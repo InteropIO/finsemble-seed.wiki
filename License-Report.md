@@ -1,5 +1,7 @@
 Finsemble 5.0.0 License Report   Sept 16, 2020
 
+[Download the CSV of this report](https://github.com/ChartIQ/finsemble-seed/releases/download/5.0.0-beta.3/license-report-seed.csv)
+
 | module name                                                     | licenses                  | repository                                                                                                  | licenseUrl                                                                                                             | parents                                                     |
 | --------------------------------------------------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | @babel/code-frame@7.10.4                                        | MIT                       | https://github.com/babel/babel                                                                              | https://github.com/babel/babel/raw/master/LICENSE                                                                      | @finsemble/finsemble-electron-adapter                       |
@@ -1316,4 +1318,4 @@ Finsemble 5.0.0 License Report   Sept 16, 2020
 | postcss-modules-local-by-default@3.0.2                          | MIT                       | https://github.com/css-modules/postcss-modules-local-by-default                                             | https://github.com/css-modules/postcss-modules-local-by-default/raw/master/LICENSE                                     | finsemble-seed                                              |
 | postcss-modules-scope@2.2.0                                     | ISC                       | https://github.com/css-modules/postcss-modules-scope                                                        | https://github.com/css-modules/postcss-modules-scope/raw/master/LICENSE                                                | finsemble-seed                                              |
 | postcss-modules-values@3.0.0                                    | ISC                       | https://github.com/css-modules/postcss-modules-values                                                       | https://github.com/css-modules/postcss-modules-values/raw/master/LICENSE                                               | finsemble-seed                                              |
-| postcss-selector-parser@6.0.2                                   | MIT     
+| postcss-selector-parser@6.
